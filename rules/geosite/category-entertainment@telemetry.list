@@ -1,0 +1,5 @@
+# geosite/category-entertainment@telemetry - converted from MetaCubeX/meta-rules-dat
+DOMAIN,disney.my.sentry.io
+DOMAIN,sentry.ppy.sh
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

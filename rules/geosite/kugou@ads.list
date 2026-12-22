@@ -1,0 +1,4 @@
+# geosite/kugou@ads - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ads.service.kugou.com
+DOMAIN-SUFFIX,adserviceretry.kglink.cn
+DOMAIN-SUFFIX,adserviceretry.kugou.com

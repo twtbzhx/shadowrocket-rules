@@ -1,0 +1,5 @@
+# geosite/mikrotik - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,mikrotik.com
+DOMAIN-SUFFIX,mt.lv
+DOMAIN-SUFFIX,mynetname.net
+DOMAIN-SUFFIX,routerboard.com

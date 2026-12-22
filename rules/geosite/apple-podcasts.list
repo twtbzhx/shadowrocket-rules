@@ -1,0 +1,5 @@
+# geosite/apple-podcasts - converted from MetaCubeX/meta-rules-dat
+DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,podcasts.apple.com
+DOMAIN-SUFFIX,applepodcasts.com
+DOMAIN-SUFFIX,podcasts.apple.com

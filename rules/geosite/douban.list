@@ -1,0 +1,4 @@
+# geosite/douban - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com

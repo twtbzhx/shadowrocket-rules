@@ -1,0 +1,4 @@
+# geosite/soundcloud - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,sndcdn.com
+DOMAIN-SUFFIX,soundcloud.cloud
+DOMAIN-SUFFIX,soundcloud.com

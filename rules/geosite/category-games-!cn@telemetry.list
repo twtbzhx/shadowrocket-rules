@@ -1,0 +1,4 @@
+# geosite/category-games-!cn@telemetry - converted from MetaCubeX/meta-rules-dat
+DOMAIN,sentry.ppy.sh
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

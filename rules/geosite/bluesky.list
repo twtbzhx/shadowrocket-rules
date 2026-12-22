@@ -1,0 +1,4 @@
+# geosite/bluesky - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,bsky.app
+DOMAIN-SUFFIX,bsky.network
+DOMAIN-SUFFIX,bsky.social

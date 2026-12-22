@@ -1,0 +1,5 @@
+# geosite/readthedocs - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,readthedocs-hosted.com
+DOMAIN-SUFFIX,readthedocs.com
+DOMAIN-SUFFIX,readthedocs.io
+DOMAIN-SUFFIX,readthedocs.org

@@ -1,0 +1,5 @@
+# geosite/disqus - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,disq.us
+DOMAIN-SUFFIX,disqus.com
+DOMAIN-SUFFIX,disquscdn.com
+DOMAIN-SUFFIX,disqusservice.com

@@ -1,0 +1,5 @@
+# geosite/piratebay - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,apibay.org
+DOMAIN-SUFFIX,pirates-forum.org
+DOMAIN-SUFFIX,thepiratebay.org
+DOMAIN-SUFFIX,torrindex.net

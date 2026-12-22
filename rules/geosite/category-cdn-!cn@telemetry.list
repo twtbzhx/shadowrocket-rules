@@ -1,0 +1,4 @@
+# geosite/category-cdn-!cn@telemetry - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,akstat.io
+DOMAIN-SUFFIX,cloudflareinsights-cn.com
+DOMAIN-SUFFIX,cloudflareinsights.com

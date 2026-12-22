@@ -1,0 +1,4 @@
+# geosite/bitly - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,bit.ly
+DOMAIN-SUFFIX,bitly.com
+DOMAIN-SUFFIX,bitly.is

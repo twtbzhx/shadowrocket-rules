@@ -1,0 +1,4 @@
+# geosite/lastpass - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,lastpass.com
+DOMAIN-SUFFIX,lastpass.eu
+DOMAIN-SUFFIX,lputil.com

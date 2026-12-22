@@ -1,0 +1,3 @@
+# geosite/shadowsockscom - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,shadowsocks.com
+DOMAIN-SUFFIX,shadowsocks.nl

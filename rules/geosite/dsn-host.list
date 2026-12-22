@@ -1,0 +1,4 @@
+# geosite/dsn-host - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ds-servers.com
+DOMAIN-SUFFIX,dsn.host
+DOMAIN-SUFFIX,dsncdn.net

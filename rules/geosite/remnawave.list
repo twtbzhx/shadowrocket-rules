@@ -1,0 +1,6 @@
+# geosite/remnawave - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,docs.rw
+DOMAIN-SUFFIX,log.rw
+DOMAIN-SUFFIX,remna.dev
+DOMAIN-SUFFIX,remna.st
+DOMAIN-SUFFIX,try.rw

@@ -1,0 +1,3 @@
+# geosite/grafanalabs - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,grafana.com
+DOMAIN-SUFFIX,grafana.net

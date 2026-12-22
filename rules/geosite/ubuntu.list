@@ -1,0 +1,5 @@
+# geosite/ubuntu - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ubuntu-touch.io
+DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,ubuntu.net
+DOMAIN-SUFFIX,ubuntuforums.org

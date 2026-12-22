@@ -1,0 +1,3 @@
+# geosite/redis - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,redis.io
+DOMAIN-SUFFIX,redislabs.com

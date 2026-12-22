@@ -1,0 +1,5 @@
+# geosite/creativecommons - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ccstatic.org
+DOMAIN-SUFFIX,creativecommons.engineering
+DOMAIN-SUFFIX,creativecommons.org
+DOMAIN-SUFFIX,licensebuttons.net

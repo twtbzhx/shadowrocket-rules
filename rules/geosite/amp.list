@@ -1,0 +1,7 @@
+# geosite/amp - converted from MetaCubeX/meta-rules-dat
+DOMAIN,amp.akamaized.net
+DOMAIN,cdn.ampproject.org
+DOMAIN-SUFFIX,amp.dev
+DOMAIN-SUFFIX,ampproject.com
+DOMAIN-SUFFIX,ampproject.net
+DOMAIN-SUFFIX,ampproject.org

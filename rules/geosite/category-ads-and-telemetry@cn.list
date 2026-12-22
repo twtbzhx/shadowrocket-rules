@@ -1,0 +1,5 @@
+# geosite/category-ads-and-telemetry@cn - converted from MetaCubeX/meta-rules-dat
+DOMAIN,crashlyticsreports-pa.googleapis.com
+DOMAIN,firebase-settings.crashlytics.com
+DOMAIN,update.crashlytics.com
+DOMAIN-SUFFIX,cloudflareinsights-cn.com

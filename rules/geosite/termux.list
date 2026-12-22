@@ -1,0 +1,4 @@
+# geosite/termux - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,termux.com
+DOMAIN-SUFFIX,termux.dev
+DOMAIN-SUFFIX,termux.org

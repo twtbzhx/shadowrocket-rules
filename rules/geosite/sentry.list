@@ -1,0 +1,5 @@
+# geosite/sentry - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,getsentry.com
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io

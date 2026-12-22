@@ -1,0 +1,4 @@
+# geosite/debian - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,debian.map.fastlydns.net
+DOMAIN-SUFFIX,debian.org
+DOMAIN-SUFFIX,dotdeb.org

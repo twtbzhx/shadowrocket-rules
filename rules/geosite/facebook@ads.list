@@ -1,0 +1,4 @@
+# geosite/facebook@ads - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,analytics.facebook.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,pixel.facebook.com

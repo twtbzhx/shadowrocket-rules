@@ -1,0 +1,8 @@
+# geosite/google-trust-services@cn - converted from MetaCubeX/meta-rules-dat
+DOMAIN,c.pki.goog
+DOMAIN,crl.pki.goog
+DOMAIN,crls.pki.goog
+DOMAIN,i.pki.goog
+DOMAIN,o.pki.goog
+DOMAIN,ocsp.pki.goog
+DOMAIN,pki-goog.l.google.com

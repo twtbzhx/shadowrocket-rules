@@ -1,0 +1,5 @@
+# geosite/ethereum - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,devcon.org
+DOMAIN-SUFFIX,ethereum.foundation
+DOMAIN-SUFFIX,ethereum.org
+DOMAIN-SUFFIX,etherscan.io

@@ -1,0 +1,4 @@
+# geosite/telekom - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,telekom.com
+DOMAIN-SUFFIX,telekom.de
+DOMAIN-SUFFIX,telesec.de

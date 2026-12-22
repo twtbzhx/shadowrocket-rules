@@ -1,0 +1,5 @@
+# geosite/category-food-cn@ads - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,logger.qmai.cn
+DOMAIN-SUFFIX,tracking.mcdonalds.com.cn
+DOMAIN-SUFFIX,trackingprd.hwwt8.com
+DOMAIN-SUFFIX,trackserver.shuxinyc.com

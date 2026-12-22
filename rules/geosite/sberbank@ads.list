@@ -1,0 +1,4 @@
+# geosite/sberbank@ads - converted from MetaCubeX/meta-rules-dat
+DOMAIN,visor.sberbank.ru
+DOMAIN-SUFFIX,ads.sber.ru
+DOMAIN-SUFFIX,clickstream.sberbank.ru

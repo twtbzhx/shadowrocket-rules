@@ -1,0 +1,4 @@
+# geosite/tor - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,exit
+DOMAIN-SUFFIX,onion
+DOMAIN-SUFFIX,tor

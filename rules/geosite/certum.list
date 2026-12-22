@@ -1,0 +1,4 @@
+# geosite/certum - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,certum.pl
+DOMAIN-SUFFIX,ocsp-certum.com
+DOMAIN-SUFFIX,ocsp-responder.com

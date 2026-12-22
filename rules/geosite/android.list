@@ -1,0 +1,5 @@
+# geosite/android - converted from MetaCubeX/meta-rules-dat
+DOMAIN,android.googlesource.com
+DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,androidify.com

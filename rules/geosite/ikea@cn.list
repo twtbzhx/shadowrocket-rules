@@ -1,0 +1,5 @@
+# geosite/ikea@cn - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ikea.cn
+DOMAIN-SUFFIX,ingka-dt.cn
+DOMAIN-SUFFIX,ingka-internal.cn
+DOMAIN-SUFFIX,ingka-system.cn

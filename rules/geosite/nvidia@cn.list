@@ -1,0 +1,5 @@
+# geosite/nvidia@cn - converted from MetaCubeX/meta-rules-dat
+DOMAIN,cn.download.nvidia.com
+DOMAIN-SUFFIX,geforce.cn
+DOMAIN-SUFFIX,gputechconf.cn
+DOMAIN-SUFFIX,nvidia.cn

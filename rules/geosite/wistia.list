@@ -1,0 +1,4 @@
+# geosite/wistia - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,embedwistia-a.akamaihd.net
+DOMAIN-SUFFIX,wistia.com
+DOMAIN-SUFFIX,wistia.net

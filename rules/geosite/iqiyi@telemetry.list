@@ -1,0 +1,3 @@
+# geosite/iqiyi@telemetry - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,ifacelog.iqiyi.com
+DOMAIN-SUFFIX,mbdlog.iqiyi.com

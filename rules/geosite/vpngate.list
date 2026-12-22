@@ -1,0 +1,4 @@
+# geosite/vpngate - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,opengw.net
+DOMAIN-SUFFIX,vpngate.jp
+DOMAIN-SUFFIX,vpngate.net
