@@ -1,6 +1,5 @@
 # geosite/pchome - converted from MetaCubeX/meta-rules-dat
 DOMAIN,ecapi-pchome.cdn.hinet.net
-DOMAIN,pchomeonline.com.tw
 DOMAIN-SUFFIX,ecimg.tw
 DOMAIN-SUFFIX,pchome.com.tw
 DOMAIN-SUFFIX,pchomeec.tw

@@ -1,0 +1,4 @@
+# geosite/category-captcha@cn - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,challenges.cloudflare-cn.com
+DOMAIN-SUFFIX,recaptcha-cn.net
+DOMAIN-SUFFIX,recaptcha.net

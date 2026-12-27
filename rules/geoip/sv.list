@@ -308,6 +308,8 @@ IP-CIDR,66.249.196.0/24,no-resolve
 IP-CIDR,66.249.198.0/24,no-resolve
 IP-CIDR,66.249.207.0/24,no-resolve
 IP-CIDR,69.167.93.64/29,no-resolve
+IP-CIDR,69.195.180.102/31,no-resolve
+IP-CIDR,69.195.183.124/30,no-resolve
 IP-CIDR,8.243.238.178/31,no-resolve
 IP-CIDR,8.243.238.72/31,no-resolve
 IP-CIDR,83.171.201.64/26,no-resolve
@@ -343,6 +345,9 @@ IP-CIDR6,2001:470:dbda::/48,no-resolve
 IP-CIDR6,2001:470:e1e2::/48,no-resolve
 IP-CIDR6,2001:470:fe91::/48,no-resolve
 IP-CIDR6,2401:3620:232:d4::/64,no-resolve
+IP-CIDR6,2605:59c7:a000:2c7::/64,no-resolve
+IP-CIDR6,2605:59c7:a000:347::/64,no-resolve
+IP-CIDR6,2605:59c7:a000:76d::/64,no-resolve
 IP-CIDR6,2606:40:205e:c000::/54,no-resolve
 IP-CIDR6,2606:40:214c:4000::/54,no-resolve
 IP-CIDR6,2606:40:2393:6c00::/54,no-resolve
@@ -400,6 +405,7 @@ IP-CIDR6,2803:cb40::/32,no-resolve
 IP-CIDR6,2803:d2e0::/32,no-resolve
 IP-CIDR6,2803:d3a0::/32,no-resolve
 IP-CIDR6,2803:d640::/32,no-resolve
+IP-CIDR6,2803:dcb0::/32,no-resolve
 IP-CIDR6,2803:dde0::/32,no-resolve
 IP-CIDR6,2803:df00::/32,no-resolve
 IP-CIDR6,2803:e6c0::/32,no-resolve
