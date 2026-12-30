@@ -1,6 +1,8 @@
 # geosite/category-forums-ru - converted from MetaCubeX/meta-rules-dat
 DOMAIN-SUFFIX,dtf.ru
 DOMAIN-SUFFIX,joyreactor.cc
+DOMAIN-SUFFIX,li.ru
+DOMAIN-SUFFIX,liveinternet.ru
 DOMAIN-SUFFIX,opennet.dev
 DOMAIN-SUFFIX,opennet.ru
 DOMAIN-SUFFIX,pikabu.ru

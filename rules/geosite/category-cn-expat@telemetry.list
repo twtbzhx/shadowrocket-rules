@@ -1,2 +1,4 @@
 # geosite/category-cn-expat@telemetry - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com

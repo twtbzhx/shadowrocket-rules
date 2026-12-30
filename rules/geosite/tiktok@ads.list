@@ -1,2 +1,4 @@
 # geosite/tiktok@ads - converted from MetaCubeX/meta-rules-dat
-DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com

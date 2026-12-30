@@ -1,4 +1,5 @@
 # geosite/category-container - converted from MetaCubeX/meta-rules-dat
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ecr.aws
