@@ -1,7 +1,7 @@
 name: Sync rules from MetaCubeX
 on:
   schedule:
-    - cron: "38 6 * * 0,3"
+    - cron: "36 7 * * 0,3"
   workflow_dispatch:
 permissions:
   contents: write
